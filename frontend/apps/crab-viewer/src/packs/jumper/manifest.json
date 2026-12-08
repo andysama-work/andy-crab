@@ -1,0 +1,560 @@
+{
+  "id": "jumper",
+  "name": "Jumper",
+  "revision": "URDF · 22 轴",
+  "description": "原版四足双钳平台，按独立连杆查看机械结构和动作。",
+  "parts": [
+    {
+      "id": "base_link",
+      "model": "base_link",
+      "description": "根连杆",
+      "layer": "机身",
+      "name": "底盘",
+      "offset": [
+        0,
+        -0.06,
+        0.015
+      ]
+    },
+    {
+      "id": "upper_shell_link",
+      "model": "upper_shell_link",
+      "description": "upper_shell_joint",
+      "layer": "机身",
+      "name": "上壳",
+      "offset": [
+        0,
+        0.08,
+        0.015
+      ]
+    },
+    {
+      "id": "display_module_link",
+      "model": "display_module_link",
+      "description": "display_module_joint",
+      "layer": "机身",
+      "name": "显示模组",
+      "offset": [
+        0,
+        0.08,
+        0.015
+      ]
+    },
+    {
+      "id": "tof_sensor_link",
+      "model": "tof_sensor_link",
+      "description": "tof_sensor_joint",
+      "layer": "机身",
+      "name": "飞行时间测距模组",
+      "offset": [
+        0,
+        0.08,
+        0.015
+      ]
+    },
+    {
+      "id": "camera_link",
+      "model": "camera_link",
+      "description": "camera_joint",
+      "layer": "机身",
+      "name": "摄像头",
+      "offset": [
+        0,
+        0.08,
+        0.015
+      ]
+    },
+    {
+      "id": "LF_shoulder_link",
+      "model": "LF_shoulder_link",
+      "description": "LF_J0_joint",
+      "layer": "左钳",
+      "name": "左钳肩部",
+      "offset": [
+        0.07,
+        0.015,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_upper_arm_link",
+      "model": "LF_upper_arm_link",
+      "description": "LF_J1_joint",
+      "layer": "左钳",
+      "name": "左钳上臂",
+      "offset": [
+        0.07,
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_forearm_link",
+      "model": "LF_forearm_link",
+      "description": "LF_J2_joint",
+      "layer": "左钳",
+      "name": "左钳前臂",
+      "offset": [
+        0.07,
+        0.045,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_palm_link",
+      "model": "LF_palm_link",
+      "description": "LF_J3_joint",
+      "layer": "左钳",
+      "name": "左钳掌体",
+      "offset": [
+        0.07,
+        0.0,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_palm_pad_f_link",
+      "model": "LF_palm_pad_f_link",
+      "description": "LF_palm_pad_f_joint",
+      "layer": "左钳",
+      "name": "左钳前掌垫",
+      "offset": [
+        0.07,
+        0.015,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_palm_pad_b_link",
+      "model": "LF_palm_pad_b_link",
+      "description": "LF_palm_pad_b_joint",
+      "layer": "左钳",
+      "name": "左钳后掌垫",
+      "offset": [
+        0.07,
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_finger_link",
+      "model": "LF_finger_link",
+      "description": "LF_J4_joint",
+      "layer": "左钳",
+      "name": "左钳钳指",
+      "offset": [
+        0.07,
+        0.045,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_finger_tip_link",
+      "model": "LF_finger_tip_link",
+      "description": "LF_finger_tip_joint",
+      "layer": "左钳",
+      "name": "左钳指尖",
+      "offset": [
+        0.07,
+        0.0,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_finger_grip_insert_link",
+      "model": "LF_finger_grip_insert_link",
+      "description": "LF_finger_grip_insert_joint",
+      "layer": "左钳",
+      "name": "左钳指端夹持面",
+      "offset": [
+        0.07,
+        0.015,
+        0.06
+      ]
+    },
+    {
+      "id": "LF_palm_grip_insert_link",
+      "model": "LF_palm_grip_insert_link",
+      "description": "LF_palm_grip_insert_joint",
+      "layer": "左钳",
+      "name": "左钳掌端夹持面",
+      "offset": [
+        0.07,
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_shoulder_link",
+      "model": "RF_shoulder_link",
+      "description": "RF_J0_joint",
+      "layer": "右钳",
+      "name": "右钳肩部",
+      "offset": [
+        -0.07,
+        0.045,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_upper_arm_link",
+      "model": "RF_upper_arm_link",
+      "description": "RF_J1_joint",
+      "layer": "右钳",
+      "name": "右钳上臂",
+      "offset": [
+        -0.07,
+        0.0,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_forearm_link",
+      "model": "RF_forearm_link",
+      "description": "RF_J2_joint",
+      "layer": "右钳",
+      "name": "右钳前臂",
+      "offset": [
+        -0.07,
+        0.015,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_palm_link",
+      "model": "RF_palm_link",
+      "description": "RF_J3_joint",
+      "layer": "右钳",
+      "name": "右钳掌体",
+      "offset": [
+        -0.07,
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_palm_pad_f_link",
+      "model": "RF_palm_pad_f_link",
+      "description": "RF_palm_pad_f_joint",
+      "layer": "右钳",
+      "name": "右钳前掌垫",
+      "offset": [
+        -0.07,
+        0.045,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_palm_pad_b_link",
+      "model": "RF_palm_pad_b_link",
+      "description": "RF_palm_pad_b_joint",
+      "layer": "右钳",
+      "name": "右钳后掌垫",
+      "offset": [
+        -0.07,
+        0.0,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_palm_grip_insert_link",
+      "model": "RF_palm_grip_insert_link",
+      "description": "RF_palm_grip_insert_joint",
+      "layer": "右钳",
+      "name": "右钳掌端夹持面",
+      "offset": [
+        -0.07,
+        0.015,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_finger_link",
+      "model": "RF_finger_link",
+      "description": "RF_J4_joint",
+      "layer": "右钳",
+      "name": "右钳钳指",
+      "offset": [
+        -0.07,
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_finger_grip_insert_link",
+      "model": "RF_finger_grip_insert_link",
+      "description": "RF_finger_grip_insert_joint",
+      "layer": "右钳",
+      "name": "右钳指端夹持面",
+      "offset": [
+        -0.07,
+        0.045,
+        0.06
+      ]
+    },
+    {
+      "id": "RF_finger_tip_link",
+      "model": "RF_finger_tip_link",
+      "description": "RF_finger_tip_joint",
+      "layer": "右钳",
+      "name": "右钳指尖",
+      "offset": [
+        -0.07,
+        0.0,
+        0.06
+      ]
+    },
+    {
+      "id": "LM_hip_link",
+      "model": "LM_hip_link",
+      "description": "LM_J0_joint",
+      "layer": "左中腿",
+      "name": "左中腿髋部",
+      "offset": [
+        0.07,
+        0.015,
+        0.06
+      ]
+    },
+    {
+      "id": "LM_thigh_link",
+      "model": "LM_thigh_link",
+      "description": "LM_J1_joint",
+      "layer": "左中腿",
+      "name": "左中腿大腿",
+      "offset": [
+        0.07,
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "id": "LM_calf_link",
+      "model": "LM_calf_link",
+      "description": "LM_J2_joint",
+      "layer": "左中腿",
+      "name": "左中腿小腿",
+      "offset": [
+        0.07,
+        0.045,
+        0.06
+      ]
+    },
+    {
+      "id": "LM_foot_tip_link",
+      "model": "LM_foot_tip_link",
+      "description": "LM_foot_tip_joint",
+      "layer": "左中腿",
+      "name": "左中腿足尖",
+      "offset": [
+        0.07,
+        0.0,
+        0.06
+      ]
+    },
+    {
+      "id": "RM_hip_link",
+      "model": "RM_hip_link",
+      "description": "RM_J0_joint",
+      "layer": "右中腿",
+      "name": "右中腿髋部",
+      "offset": [
+        -0.07,
+        0.015,
+        0.06
+      ]
+    },
+    {
+      "id": "RM_thigh_link",
+      "model": "RM_thigh_link",
+      "description": "RM_J1_joint",
+      "layer": "右中腿",
+      "name": "右中腿大腿",
+      "offset": [
+        -0.07,
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "id": "RM_calf_link",
+      "model": "RM_calf_link",
+      "description": "RM_J2_joint",
+      "layer": "右中腿",
+      "name": "右中腿小腿",
+      "offset": [
+        -0.07,
+        0.045,
+        0.06
+      ]
+    },
+    {
+      "id": "RM_foot_tip_link",
+      "model": "RM_foot_tip_link",
+      "description": "RM_foot_tip_joint",
+      "layer": "右中腿",
+      "name": "右中腿足尖",
+      "offset": [
+        -0.07,
+        0.0,
+        0.06
+      ]
+    },
+    {
+      "id": "LR_hip_link",
+      "model": "LR_hip_link",
+      "description": "LR_J0_joint",
+      "layer": "左后腿",
+      "name": "左后腿髋部",
+      "offset": [
+        0.07,
+        0.015,
+        -0.06
+      ]
+    },
+    {
+      "id": "LR_thigh_link",
+      "model": "LR_thigh_link",
+      "description": "LR_J1_joint",
+      "layer": "左后腿",
+      "name": "左后腿大腿",
+      "offset": [
+        0.07,
+        0.03,
+        -0.06
+      ]
+    },
+    {
+      "id": "LR_calf_link",
+      "model": "LR_calf_link",
+      "description": "LR_J2_joint",
+      "layer": "左后腿",
+      "name": "左后腿小腿",
+      "offset": [
+        0.07,
+        0.045,
+        -0.06
+      ]
+    },
+    {
+      "id": "LR_foot_tip_link",
+      "model": "LR_foot_tip_link",
+      "description": "LR_foot_tip_joint",
+      "layer": "左后腿",
+      "name": "左后腿足尖",
+      "offset": [
+        0.07,
+        0.0,
+        -0.06
+      ]
+    },
+    {
+      "id": "RR_hip_link",
+      "model": "RR_hip_link",
+      "description": "RR_J0_joint",
+      "layer": "右后腿",
+      "name": "右后腿髋部",
+      "offset": [
+        -0.07,
+        0.015,
+        -0.06
+      ]
+    },
+    {
+      "id": "RR_thigh_link",
+      "model": "RR_thigh_link",
+      "description": "RR_J1_joint",
+      "layer": "右后腿",
+      "name": "右后腿大腿",
+      "offset": [
+        -0.07,
+        0.03,
+        -0.06
+      ]
+    },
+    {
+      "id": "RR_calf_link",
+      "model": "RR_calf_link",
+      "description": "RR_J2_joint",
+      "layer": "右后腿",
+      "name": "右后腿小腿",
+      "offset": [
+        -0.07,
+        0.045,
+        -0.06
+      ]
+    },
+    {
+      "id": "RR_foot_tip_link",
+      "model": "RR_foot_tip_link",
+      "description": "RR_foot_tip_joint",
+      "layer": "右后腿",
+      "name": "右后腿足尖",
+      "offset": [
+        -0.07,
+        0.0,
+        -0.06
+      ]
+    }
+  ],
+  "model": "../../assets/models/jumper.glb",
+  "rig": {
+    "model": "../../assets/models/jumper.glb",
+    "source": "../../motion-data/rig.json"
+  },
+  "motions": [
+    {
+      "id": "walk",
+      "name": "行走",
+      "asset": "../../motion-data/walk.json"
+    },
+    {
+      "id": "hello",
+      "name": "挥手",
+      "asset": "../../motion-data/hello.json"
+    },
+    {
+      "id": "paw",
+      "name": "抬爪",
+      "asset": "../../motion-data/paw.json"
+    },
+    {
+      "id": "bow",
+      "name": "鞠躬",
+      "asset": "../../motion-data/bow.json"
+    },
+    {
+      "id": "salute",
+      "name": "敬礼",
+      "asset": "../../motion-data/salute.json"
+    }
+  ],
+  "bom": [],
+  "lessons": [],
+  "wires": [],
+  "assembly": [],
+  "traces": [],
+  "diagnostics": [],
+  "tour": [
+    {
+      "title": "机身与传感器",
+      "parts": [
+        "upper_shell_link",
+        "tof_sensor_link"
+      ],
+      "explode": 0.55,
+      "text": "上壳前方布置显示与测距模组。"
+    },
+    {
+      "title": "右中腿的运动链",
+      "parts": [
+        "RM_hip_link",
+        "RM_thigh_link",
+        "RM_calf_link",
+        "RM_foot_tip_link"
+      ],
+      "explode": 0.8,
+      "text": "沿髋部、大腿、小腿到足尖观察相邻连杆。"
+    }
+  ]
+}

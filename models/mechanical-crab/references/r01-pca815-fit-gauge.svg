@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="80mm" viewBox="0 0 100 80" role="img" aria-labelledby="title description">
+  <title id="title">Adafruit 815 PCA9685 1:1 mounting hole check</title>
+  <desc id="description">62.23 by 25.40 mm board, four 2.50 mm holes at 55.88 by 19.05 mm pitch, and a 50 mm scale check in each axis. Source is the Adafruit Rev C Eagle board.</desc>
+  <rect width="100" height="80" fill="white"/>
+  <g font-family="sans-serif" fill="#222">
+    <text x="8" y="8" font-size="4">Adafruit 815 · PCB fit check</text>
+    <text x="8" y="13" font-size="2.8">1:1 at 100% print size · millimeters · Rev C Eagle</text>
+    <text x="8" y="50" font-size="2.8">4 × Ø2.50 · pitch 55.88 × 19.05</text>
+    <text x="8" y="55" font-size="2.8">Bare outline 62.23 × 25.40 · verify against sample</text>
+    <text x="12" y="72" font-size="2.8">50 mm X</text>
+    <text x="89" y="64" font-size="2.8" transform="rotate(-90 89 64)">50 mm Y</text>
+  </g>
+  <!-- Coordinates use the upper-left outline bounds as the board datum. -->
+  <g transform="translate(8 19)" fill="none" stroke="#222" stroke-width="0.18">
+    <rect width="62.23" height="25.4" rx="3.175"/>
+    <circle cx="3.175" cy="3.175" r="1.25"/>
+    <circle cx="59.055" cy="3.175" r="1.25"/>
+    <circle cx="3.175" cy="22.225" r="1.25"/>
+    <circle cx="59.055" cy="22.225" r="1.25"/>
+    <path d="M1.375 3.175h3.6 M3.175 1.375v3.6 M57.255 3.175h3.6 M59.055 1.375v3.6 M1.375 22.225h3.6 M3.175 20.425v3.6 M57.255 22.225h3.6 M59.055 20.425v3.6" stroke-width="0.1"/>
+  </g>
+  <path d="M8 65v4 M8 67h50 M58 65v4 M91 19h4 M93 19v50 M91 69h4" fill="none" stroke="#222" stroke-width="0.18"/>
+</svg>

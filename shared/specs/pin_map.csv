@@ -1,0 +1,35 @@
+﻿signal_id,功能,控制器,引脚或通道,方向,对端,电平,状态,备注,来源
+I2C_SDA,I2C_SDA,MCU,GPIO18,双向,PCA SDA,3.3 V,设计锁定_台架待验,非触屏标准板；禁止占用同一 GPIO 的扩展功能,https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/main/schematic/T_Display_S3.pdf
+I2C_SCL,I2C_SCL,MCU,GPIO17,输出开漏,PCA SCL,3.3 V,设计锁定_台架待验,非触屏标准板；禁止占用同一 GPIO 的扩展功能,https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/main/schematic/T_Display_S3.pdf
+TRIG_L,TRIG_L,MCU,GPIO1,输出,U1 A1,3.3 V,设计锁定_台架待验,非触屏标准板；禁止占用同一 GPIO 的扩展功能,https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/main/schematic/T_Display_S3.pdf
+ECHO_L,ECHO_L,MCU,GPIO2,输入,U2 1Y,3.3 V,设计锁定_台架待验,非触屏标准板；禁止占用同一 GPIO 的扩展功能,https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/main/schematic/T_Display_S3.pdf
+TRIG_R,TRIG_R,MCU,GPIO10,输出,U1 A2,3.3 V,设计锁定_台架待验,非触屏标准板；禁止占用同一 GPIO 的扩展功能,https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/main/schematic/T_Display_S3.pdf
+ECHO_R,ECHO_R,MCU,GPIO11,输入,U2 2Y,3.3 V,设计锁定_台架待验,非触屏标准板；禁止占用同一 GPIO 的扩展功能,https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/main/schematic/T_Display_S3.pdf
+LED_TX,LED_TX,MCU,GPIO12,输出,U1 A3,3.3 V,设计锁定_台架待验,非触屏标准板；禁止占用同一 GPIO 的扩展功能,https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/main/schematic/T_Display_S3.pdf
+SERVO_OE_N,SERVO_OE_N,MCU,GPIO13,输出开漏,PCA /OE,3.3 V,设计锁定_台架待验,低有效；开漏释放时外部上拉至3V3,https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/main/schematic/T_Display_S3.pdf
+LCD_POWER,屏幕电源使能,MCU,GPIO15,输出,板载 LCD Power EN,3.3 V,板载保留,高电平使能,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_BL,屏幕背光,MCU,GPIO38,输出,板载 ST7789V BL,3.3 V,板载保留,高电平开启,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_RST,屏幕复位,MCU,GPIO5,输出,板载 ST7789V RST,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_CS,屏幕片选,MCU,GPIO6,输出,板载 ST7789V CS,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_DC,屏幕数据命令选择,MCU,GPIO7,输出,板载 ST7789V DC,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_WR,屏幕写选通,MCU,GPIO8,输出,板载 ST7789V WR,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_RD,屏幕读选通,MCU,GPIO9,输出,板载 ST7789V RD,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_D0,屏幕并行数据 0,MCU,GPIO39,输出,板载 ST7789V D0,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_D1,屏幕并行数据 1,MCU,GPIO40,输出,板载 ST7789V D1,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_D2,屏幕并行数据 2,MCU,GPIO41,输出,板载 ST7789V D2,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_D3,屏幕并行数据 3,MCU,GPIO42,输出,板载 ST7789V D3,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_D4,屏幕并行数据 4,MCU,GPIO45,输出,板载 ST7789V D4,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_D5,屏幕并行数据 5,MCU,GPIO46,输出,板载 ST7789V D5,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_D6,屏幕并行数据 6,MCU,GPIO47,输出,板载 ST7789V D6,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+LCD_D7,屏幕并行数据 7,MCU,GPIO48,输出,板载 ST7789V D7,3.3 V,板载保留,,https://wiki.lilygo.cc/products/t-display-series/t-display-s3/
+PWM_0,leg_l1,PCA,CH0,输出,SRV leg_l1,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_1,leg_l2,PCA,CH1,输出,SRV leg_l2,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_2,leg_l3,PCA,CH2,输出,SRV leg_l3,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_3,leg_l4,PCA,CH3,输出,SRV leg_l4,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_4,leg_r1,PCA,CH4,输出,SRV leg_r1,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_5,leg_r2,PCA,CH5,输出,SRV leg_r2,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_6,leg_r3,PCA,CH6,输出,SRV leg_r3,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_7,leg_r4,PCA,CH7,输出,SRV leg_r4,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_8,claw_left,PCA,CH8,输出,SRV claw_left,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_9,claw_right,PCA,CH9,输出,SRV claw_right,3.3 V PWM,设计锁定_台架待验,初始 50 Hz；中位和端点逐路校准,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
+PWM_UNUSED,预留,PCA,CH10–15,输出,无,3.3 V PWM,禁用,固件置 FULL OFF,https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf

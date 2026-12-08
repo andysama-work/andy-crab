@@ -1,0 +1,16 @@
+{
+    "out_dir":  "f:/project/code/andy-crab/qa_views",
+    "contact_sheet":  true,
+    "overwrite":  true,
+    "engine":  "BLENDER_EEVEE",
+    "resolution":  1200,
+    "views":  [
+                  "front",
+                  "three_quarter",
+                  "side",
+                  "back"
+              ],
+    "isolate":  true,
+    "target":  "shell_top",
+    "wire":  false
+}

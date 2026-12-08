@@ -1,0 +1,24 @@
+item_id,零件名称,类别,数量,单位,推荐型号或SKU,关键参数,替代型号,是否必须,采购状态,风险备注,glb_ids,来源
+MCU,主控板,核心件,1,块,LILYGO T-Display-S3 非触屏版 / 焊排针版,1.9 英寸 ST7789V；USB-C；收货核对板修订,同版未焊排针＋自行焊接,是,待采购,核对排针和屏幕；不选 AMOLED / Pro / Touch,board_esp32s3,https://lilygo.cc/en-us/products/t-display-s3
+PCA,PWM 驱动板,核心件,1,块,Adafruit 815 / PCA9685,16 路；3.3 V VCC；I²C 0x40；可访问 OE,经原理图及 OE 验证的同芯片模块,是,待采购,须验证或修改 OE 默认上拉；V+ 端子留空,board_pca9685,https://www.adafruit.com/product/815
+SRV,位置舵机,核心件,10,只,TowerPro SG90 Analog 9g,4.8 V；JR 型 3 线；POM 齿轮,同型同批次；变更型号须复核机械与电源,是,先购同批样件,堵转电流待测；逐只核对 PWM / V+ / GND 线序,leg_l1;leg_l2;leg_r1;leg_r2;claw_left;claw_right,https://towerpro.com.tw/product/sg90-analog/
+SONAR,超声波模块,核心件,2,块,HC-SR04P 四针 TRIG/ECHO 版（主选 SKU 待核）；SparkFun SEN-15569（5 V 替代样件）,两者均按本设计 5 V 供电；逐只核对 VCC/TRIG/ECHO/GND 并保留 U1/U2,SparkFun SEN-15569 为 HC-SR04；实测通过后才可替换,是,已有替代样件 SKU，待试装及 T06,记录批次和探头中心距；实测 ECHO 电平、连接器朝向及装壳后双探头测距,sensor_ultrasonic_l;sensor_ultrasonic_r,https://www.sparkfun.com/ultrasonic-distance-sensor-hc-sr04.html
+LED,可寻址 RGB 柔性灯带,核心件,1,段,Adafruit 1376 白色 30 LED/m，取连续 30 像素样段,5 V；约 1 m；原 SKU 为卷装；沿实测轮廓固定,同协议 30 LED/m 样带，重测电流和色序,是,待试装,设计 30 像素，GLB 仅作展示；收货核对像素协议,led_strip,https://www.adafruit.com/product/1376
+PS_SYS,逻辑及外围台架电源,核心件,1,路,MEAN WELL GST60A05-P1J（台架候选）,5 V / 6 A；5.5 × 2.1 mm 中心正；有过载保护,封闭式 5 V / ≥4 A 稳压输出＋限流,是,已列候选 SKU，待带载验证,配 ≥4 A 匹配母座和转接线；实测 USB-C 与 AUX 电压后放行,battery,https://www.meanwell.com/Upload/PDF/GST60A/GST60A-SPEC-CN.PDF
+PS_SRV,舵机台架电源,核心件,1,路,B&K Precision 1902B-220V（台架候选）,后部主输出 1–60 V / 0–15 A；可调恒流；台架目标 4.8 V / ≥12 A,已有的封闭式独立输出，如通过 4.8 V / ≥12 A 与限流验证,是,已列候选 SKU，待带载验证,确认输入铭牌为 220 V 版本；后部接线；核对限流瞬态和共地点,battery,https://www.bkprecision.com/products/power-supplies/1902B?region_code=eu
+U1,升电平逻辑缓冲,核心件,1,件,TI SN74LVC8T245PWR ＋ TSSOP-24 / 0.65 mm 转接板,VCCA=3.3 V；VCCB=5 V；A→B；掉电隔离,同规格双电源转换器，经等效审核,是,待采购,按封装引脚图装配；未用输入固定,,https://www.ti.com/product/SN74LVC8T245
+U2,回波降电平缓冲,核心件,1,件,TI SN74LVC2G17DBVR ＋ SOT-23-6 / 0.95 mm 转接板,VCC=3.3 V；输入耐 5.5 V；Ioff,同规格双通道缓冲，经等效审核,是,待采购,ECHO 经缓冲后进 ESP32,,https://www.ti.com/product/SN74LVC2G17
+CAP,电源去耦电容组,核心件,1,组,舵机母线 2×1000 µF；灯带 1×470 µF；均 ≥10 V；另备 3×100 nF + 1×1 µF 陶瓷,电解低 ESR；陶瓷布局按 W060–W062,按跌落、浪涌与纹波测量改型,是,待台架确认,极性与浪涌实测后冻结,capacitor,power_budget.md
+RES,接口电阻组,耗材,1,组,10 kΩ ×14；330 Ω ×1；1%,1 个 PCA OE 上拉；3 个 U1 A 侧和 5 个未用 B 侧；3 个 TRIG/DIN 和 2 个 ECHO 下拉,同值合规件,是,待采购,另按实测补 I²C 上拉；检查板载并联值,,wiring_matrix.csv
+FUSE_F1,主控支路保险 F1,核心件,1,只,Eaton Bussmann ABC-1-1/2-R（候选）,1.5 A / 125 VDC；6.3 × 32 mm 陶瓷快断,同尺寸同额定且时间-电流验证通过,是,待配电实测,记录 USB-C 上电浪涌和 F1 带载压降,battery,https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-abc-fast-acting-ceramic-tube-fuses-data-sheet.pdf
+FUSE_F2,舵机支路保险 F2,核心件,1,只,Eaton Bussmann ABC-12-R（候选）,12 A / 125 VDC；6.3 × 32 mm 陶瓷快断,按故障电流和限流协同重新选型,是,待配电实测,15 A 限流时无法用 135% 指标保证切断时间,battery,https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-abc-fast-acting-ceramic-tube-fuses-data-sheet.pdf
+FUSE_F3,外围支路保险 F3,核心件,1,只,Eaton Bussmann ABC-3-R（候选）,3 A / 125 VDC；6.3 × 32 mm 陶瓷快断,同尺寸同额定且时间-电流验证通过,是,待配电实测,记录电容充电浪涌与满白负载端电压,battery,https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-abc-fast-acting-ceramic-tube-fuses-data-sheet.pdf
+FUSE_HOLDER,三路串联保险座,核心件,3,只,Littelfuse 01500312H（候选）,6.3 × 32 mm；15 A；16 AWG 预接引线,同尺寸且带可核验 DC 额定值,是,待配电实测,逐路标记保险额定值；压接、绝缘及温升须验证,battery,https://www.littelfuse.com/assetdocs/littelfuse-150322-series-fuse-holder-datasheet?assetguid=126d0489-0c23-4c79-83d4-547123395b6a
+SW_SRV,台架舵机支路手动断电开关,核心件,1,只,NKK S1A（候选）,SPST ON/OFF；30 VDC / 20 A 阻性额定；焊片 1 与 3,有相应 DC 负载能力并经带载试验的型号,是,待配电实测,仅供手动支路断电样件；T13 联动需另选独立辅助触点方案,battery,https://www.nkkswitches.com/pdf/stogglesmedcap-1.pdf#page=2
+HARNESS,接插件与线缆,耗材,1,组,JR 三针转接 ×10；2.54 mm 信号端子；短 18 AWG 主母线、22 AWG 单舵机支路、细信号线,再备热缩、扎带与泡棉胶；大电流使用有额定值的端子/压接件,已验证等效端子与线缆,是,待线长实测,信号排针/XH 不承担整条舵机母线,,wiring_matrix.csv
+PETG,上壳与两支架,制造件,3,件,PETG 样件；对应机械图号待发布,按实物打样；打印参数见装配清单,不同材料需重新验证,是,制造冻结前暂停批量,GLB 尺寸仅展示,shell_top;screen_mount;sonar_housing,assembly_checklist.md
+CHASSIS,底盘,制造件,1,件,展示模型基于 Jumper 底壳；样件图号待发布,确认板卡定位孔及线束空间,无,是,待机械验证,网页网格用于外观展示,chassis_base,assembly_checklist.md
+LINK,双钳与四足机构,制造件,6,套,机械 CAD 图号待发布,活动件、舵盘、铰点、公差与固定方案分件设计,无,是,制造冻结前暂停批量,展示节点内的网格岛未定义制造接口,leg_l1;leg_l2;leg_r1;leg_r2;claw_left;claw_right,assembly_checklist.md
+FAST,紧固件试装组,耗材,1,组,M2 / M2.5 螺钉及螺母、铜柱、热熔螺母样品,舵机用随件安装螺钉和舵盘中心螺钉,待孔位和材料锁定后定 SKU,是,先购样件,正式数量与长度按机械图纸冻结,,assembly_checklist.md
+TOOLS,装配与测量工具,工具,1,组,万用表、烙铁、压线钳、小螺丝刀、USB 数据线、游标卡尺、示波器及电流探头,示波器与电流探头可借用；需能记录峰值和跌落,逻辑分析仪辅助、带记录功能的等效仪器,是,待盘点,USB 电流表不能替代瞬态测量,,assembly_checklist.md
+BAT_ALT,电池与稳压模块,后续选项,0,组,机载电池方案待评估,电芯、BMS、充电、保险、额定电流和稳压单独设计,外置台架电源,否,基线外,不依据展示模型采购电芯,battery,power_budget.md

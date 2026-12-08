@@ -1,0 +1,343 @@
+.tw-wiring {
+  display: grid;
+  gap: 12px;
+}
+.tw-wiring-circuits,
+.tw-wiring-subfilters,
+.tw-wiring-servo-wires,
+.tw-wiring-chain {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tw-wiring-circuits button,
+.tw-wiring-subfilters button,
+.tw-wiring-servo-wires button,
+.tw-wiring-chain button {
+  border: 1px solid #d5c7b8;
+  border-radius: 6px;
+  padding: 6px 9px;
+  font-size: 12px;
+  background: #fbf7f0;
+  color: #55483e;
+}
+.tw-wiring-circuits button[aria-pressed='true'],
+.tw-wiring-subfilters button[aria-pressed='true'],
+.tw-wiring-servo-wires button[aria-pressed='true'],
+.tw-wiring-chain button[aria-pressed='true'] {
+  background: #88412f;
+  border-color: #88412f;
+  color: #fffdfa;
+  font-weight: 700;
+}
+.tw-wiring-field {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.tw-wiring-field select,
+.tw-wiring-field input {
+  width: 100%;
+  min-width: 0;
+}
+.tw-wiring-spec {
+  border: 1px solid #dfd2c3;
+  border-radius: 8px;
+  background: #fcf9f3;
+  padding: 11px 12px;
+  display: grid;
+  gap: 8px;
+}
+.tw-wiring-spec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+}
+.tw-wiring-spec-head code {
+  font-size: 12px;
+  color: #7c4c37;
+  font-weight: 700;
+}
+.tw-wiring-spec-head strong {
+  font: 750 15px 'IBM Plex Mono', Consolas, monospace;
+  color: #2f2723;
+}
+.tw-wiring-spec-head span {
+  margin-left: auto;
+  font: 650 12px 'IBM Plex Mono', Consolas, monospace;
+  color: #88412f;
+}
+.tw-wiring-route-text {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 650;
+  color: #3a3029;
+}
+.tw-wiring-kv {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+  margin: 0;
+  font-size: 12px;
+}
+.tw-wiring-kv div {
+  display: grid;
+  gap: 2px;
+}
+.tw-wiring-kv dt {
+  color: #776759;
+}
+.tw-wiring-kv dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 650;
+  color: #352c26;
+}
+.tw-wiring-swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid #8a7c6d;
+  flex-shrink: 0;
+}
+.tw-wiring-note {
+  margin: 0;
+  font-size: 12px;
+  color: #5f5246;
+  line-height: 1.55;
+}
+.tw-wiring-section-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b594a;
+  margin: 0 0 6px;
+}
+.tw-wiring .hw-trace {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 10px;
+  border: 1px solid #ddcebb;
+  border-radius: 8px;
+  background:
+    linear-gradient(to right, #bca98e2b 1px, transparent 1px),
+    linear-gradient(to bottom, #bca98e2b 1px, transparent 1px),
+    #f6f0e6;
+  background-size: 20px 20px;
+}
+.tw-wiring .hw-trace-source {
+  position: relative;
+}
+.tw-wiring .hw-trace-paths {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.tw-wiring .hw-trace-path {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.tw-wiring .hw-trace-leg {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+}
+.tw-wiring .hw-trace-line {
+  position: relative;
+  width: 2px;
+  height: 24px;
+  justify-self: center;
+  background: var(--wire-color);
+  color: var(--wire-color);
+}
+.tw-wiring .hw-trace-line svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #f6f0e6;
+}
+.tw-wiring .hw-trace-line span {
+  position: absolute;
+  left: 12px;
+  bottom: 5px;
+  font: 650 10px 'IBM Plex Mono', Consolas, monospace;
+  white-space: nowrap;
+  background: #f6f0e6;
+  padding-inline: 2px;
+}
+.tw-wiring .hw-trace-line .hw-arrow-wide {
+  display: none;
+}
+.tw-wiring .hw-trace-line .hw-arrow-narrow {
+  display: block;
+}
+.tw-wiring .hw-trace[data-branches='true'] .hw-trace-source {
+  margin-bottom: 10px;
+}
+.tw-wiring .hw-trace[data-branches='true'] .hw-trace-source::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  bottom: -10px;
+  width: 2px;
+  height: 10px;
+  background: var(--wire-color);
+}
+.tw-wiring .hw-trace[data-branches='true'] .hw-trace-paths {
+  margin-left: 12px;
+}
+.tw-wiring .hw-trace[data-branches='true'] .hw-trace-paths::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 28px 0;
+  width: 2px;
+  background: var(--wire-color);
+}
+.tw-wiring .hw-trace[data-branches='true'] .hw-trace-leg {
+  grid-template-columns: 16px minmax(0, 1fr);
+}
+.tw-wiring .hw-trace[data-branches='true'] .hw-trace-line {
+  height: 2px;
+  width: 16px;
+}
+.tw-wiring .hw-trace[data-branches='true'] .hw-trace-line span {
+  display: none;
+}
+.tw-wiring .hw-endpoint {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 6px 8px;
+  text-align: left;
+  min-width: 0;
+  width: 100%;
+  min-height: 52px;
+  background: #fffdfa;
+  border: 1px solid #d5c6b6;
+  border-radius: 6px;
+}
+.tw-wiring .hw-endpoint strong,
+.tw-wiring .hw-endpoint small {
+  display: block;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.tw-wiring .hw-endpoint strong {
+  font-size: 13px;
+}
+.tw-wiring .hw-endpoint small {
+  margin-top: 2px;
+  color: var(--wire-color);
+  font: 700 12px/1.35 'IBM Plex Mono', Consolas, monospace;
+}
+.tw-wiring .hw-device-art {
+  width: 40px;
+  height: 38px;
+  object-fit: contain;
+  flex: 0 0 40px;
+}
+.tw-wiring .hw-device-symbol {
+  display: none;
+}
+.tw-wiring .hw-inline {
+  color: #705940;
+}
+.tw-wiring .harness {
+  border: 1px solid #d9cbbd;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #fcf9f3;
+}
+.tw-wiring .harness-head,
+.tw-wiring .harness-branch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+.tw-wiring .harness-head button,
+.tw-wiring .harness-branch select {
+  background: #eee7da;
+  border: 1px solid #d7cab7;
+  border-radius: 5px;
+  padding: 5px 8px;
+  color: #364f41;
+}
+.tw-wiring .harness-branch select {
+  min-width: 0;
+  max-width: 74%;
+}
+.tw-wiring .harness-canvas {
+  height: clamp(210px, 28vh, 300px);
+  background: #eee9de;
+}
+.tw-wiring .harness-canvas canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+.tw-wiring .harness p,
+.tw-wiring .harness small {
+  display: block;
+  margin: 0;
+  padding: 6px 10px;
+  font-size: 12px;
+  line-height: 1.55;
+}
+.tw-wiring .harness small {
+  color: #675b4d;
+  padding-top: 0;
+}
+.tw-wiring .harness-pins {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px 8px;
+  background: #f3eee4;
+  font-size: 12px;
+  text-align: center;
+}
+.tw-wiring .harness-pins i {
+  width: 24px;
+  flex: 0 0 24px;
+  height: 4px;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px #8b8478;
+}
+.tw-wiring .harness-pins b {
+  display: inline-block;
+  color: #274b3b;
+}
+.tw-wiring-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+}
+.tw-wiring-parts {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: #4f4339;
+}
+@media (pointer: coarse) {
+  .tw-wiring-circuits button,
+  .tw-wiring-subfilters button,
+  .tw-wiring-servo-wires button,
+  .tw-wiring-chain button,
+  .tw-wiring .harness-head button {
+    min-height: 44px;
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "script-evidence/1",
+  "script": "export_asset.py",
+  "verdict": "PASS",
+  "summary": {
+    "path": "f:/project/code/andy-crab/mechanical_crab.glb",
+    "exists": true,
+    "bytes": 1745424,
+    "engine": "web",
+    "objects": [
+      "shell_top",
+      "screen_mount",
+      "sonar_housing",
+      "claw_left",
+      "claw_right",
+      "leg_r1",
+      "leg_r2",
+      "leg_r3",
+      "leg_r4",
+      "leg_l1",
+      "leg_l2",
+      "leg_l3",
+      "leg_l4",
+      "board_esp32s3",
+      "board_pca9685",
+      "sensor_ultrasonic_l",
+      "sensor_ultrasonic_r",
+      "led_strip",
+      "capacitor",
+      "battery"
+    ],
+    "verify_ok": true
+  },
+  "time": "2026-12-02T09:38:26.017276+00:00"
+}

@@ -1,0 +1,63 @@
+wire_id,net_id,起点,终点,电压或信号,线色,接插件或线规,备注,glb_ids,glb_route
+W001,I2C_SDA,MCU GPIO18,PCA SDA,3.3 V,蓝,2.54 mm 信号线,有效上拉到 MCU_3V3；验 100 kHz,board_esp32s3;board_pca9685,board_esp32s3;board_pca9685
+W002,I2C_SCL,MCU GPIO17,PCA SCL,3.3 V,黄,2.54 mm 信号线,有效上拉到 MCU_3V3；验 100 kHz,board_esp32s3;board_pca9685,board_esp32s3;board_pca9685
+W003,TRIG_L,MCU GPIO1,U1 A1（3 脚）,3.3 V,白,2.54 mm 信号线,直连到所列端点,board_esp32s3,
+W004,ECHO_L,U2 1Y（6 脚）,MCU GPIO2,3.3 V,绿,2.54 mm 信号线,直连到所列端点,board_esp32s3,
+W005,TRIG_R,MCU GPIO10,U1 A2（4 脚）,3.3 V,白,2.54 mm 信号线,直连到所列端点,board_esp32s3,
+W006,ECHO_R,U2 2Y（4 脚）,MCU GPIO11,3.3 V,绿,2.54 mm 信号线,直连到所列端点,board_esp32s3,
+W007,LED_TX,MCU GPIO12,U1 A3（5 脚）,3.3 V,白,2.54 mm 信号线,直连到所列端点,board_esp32s3,
+W008,SERVO_OE_N,MCU GPIO13,PCA /OE,3.3 V,白,2.54 mm 信号线,PCA 端默认高；核对或移除模块下拉并加 10 kΩ 上拉,board_esp32s3;board_pca9685,board_esp32s3;board_pca9685
+W009,PWM_0,PCA CH0 S,SRV leg_l1 PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;leg_l1,board_pca9685;leg_l1
+W010,SERVO_4V8,舵机配电 +,SRV leg_l1 V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,leg_l1,
+W011,GND,舵机配电 –,SRV leg_l1 GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,leg_l1,
+W012,PWM_1,PCA CH1 S,SRV leg_l2 PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;leg_l1,board_pca9685;leg_l1
+W013,SERVO_4V8,舵机配电 +,SRV leg_l2 V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,leg_l1,
+W014,GND,舵机配电 –,SRV leg_l2 GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,leg_l1,
+W015,PWM_2,PCA CH2 S,SRV leg_l3 PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;leg_l2,board_pca9685;leg_l2
+W016,SERVO_4V8,舵机配电 +,SRV leg_l3 V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,leg_l2,
+W017,GND,舵机配电 –,SRV leg_l3 GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,leg_l2,
+W018,PWM_3,PCA CH3 S,SRV leg_l4 PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;leg_l2,board_pca9685;leg_l2
+W019,SERVO_4V8,舵机配电 +,SRV leg_l4 V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,leg_l2,
+W020,GND,舵机配电 –,SRV leg_l4 GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,leg_l2,
+W021,PWM_4,PCA CH4 S,SRV leg_r1 PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;leg_r1,board_pca9685;leg_r1
+W022,SERVO_4V8,舵机配电 +,SRV leg_r1 V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,leg_r1,
+W023,GND,舵机配电 –,SRV leg_r1 GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,leg_r1,
+W024,PWM_5,PCA CH5 S,SRV leg_r2 PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;leg_r1,board_pca9685;leg_r1
+W025,SERVO_4V8,舵机配电 +,SRV leg_r2 V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,leg_r1,
+W026,GND,舵机配电 –,SRV leg_r2 GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,leg_r1,
+W027,PWM_6,PCA CH6 S,SRV leg_r3 PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;leg_r2,board_pca9685;leg_r2
+W028,SERVO_4V8,舵机配电 +,SRV leg_r3 V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,leg_r2,
+W029,GND,舵机配电 –,SRV leg_r3 GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,leg_r2,
+W030,PWM_7,PCA CH7 S,SRV leg_r4 PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;leg_r2,board_pca9685;leg_r2
+W031,SERVO_4V8,舵机配电 +,SRV leg_r4 V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,leg_r2,
+W032,GND,舵机配电 –,SRV leg_r4 GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,leg_r2,
+W033,PWM_8,PCA CH8 S,SRV claw_left PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;claw_left,board_pca9685;claw_left
+W034,SERVO_4V8,舵机配电 +,SRV claw_left V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,claw_left,
+W035,GND,舵机配电 –,SRV claw_left GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,claw_left,
+W036,PWM_9,PCA CH9 S,SRV claw_right PWM,3.3 V PWM,橙,JR 三针转接,只取 PCA 的 S；保持舵机插头线序,board_pca9685;claw_right,board_pca9685;claw_right
+W037,SERVO_4V8,舵机配电 +,SRV claw_right V+,4.8 V,红,JR / 22 AWG 支路,各舵机独立并联回配电,claw_right,
+W038,GND,舵机配电 –,SRV claw_right GND,0 V,棕/黑,JR / 22 AWG 支路,堵转电流不经 PCA 板,claw_right,
+W039,SYS_5V,PS_SYS +,F1/F3 输入,5.0 V,红,额定配电端子,分支各用保险,battery,
+W040,LOGIC_5V,F1 输出,MCU USB-C VBUS（合规 USB-C 供电转接）,5.0 V,红,USB-C 电源线,刷机前断开外部 USB-C 电源；禁止与电脑 VBUS 并联,board_esp32s3,
+W041,GND,PS_SYS –,星形 GND,0 V,黑,额定配电端子,共同参考点,battery,
+W042,GND,PS_SRV –,星形 GND,0 V,黑,18 AWG / 额定端子,保持供电输出隔离于市电且允许共地,battery,
+W043,GND,星形 GND,MCU GND（经 USB-C 供电线）,0 V,黑,USB-C 电源线,调试配线须保证 GND 连续,board_esp32s3,
+W044,SERVO_4V8,PS_SRV +,F2 → DC 断电开关 → 舵机配电 +,4.8 V,红,18 AWG / ≥15 A DC 端子,实测降压与温升；PCA V+ 端子和 V+ 排针悬空,battery,
+W045,GND,星形 GND,舵机配电 –,0 V,黑,18 AWG / ≥15 A DC 端子,功率回流与逻辑布线分开,,
+W046,SERVO_4V8,舵机配电 +,CAP 舵机电解正极,4.8 V,红,短 22 AWG,2×1000 µF 并联，落在断电开关下游,capacitor,
+W047,GND,舵机配电 –,CAP 舵机电解负极,0 V,黑,短 22 AWG,注意极性,capacitor,
+W048,AUX_5V,F3 输出,U1 VCCB（23、24 脚）/ 两只 SONAR VCC / LED 5V / LED 电解正极,5.0 V,红,配电分支 / 22 AWG,超声与灯带共享 F3，分别分线；电容贴近灯带入口,led_strip;sensor_ultrasonic_l;sensor_ultrasonic_r;capacitor,
+W049,MCU_3V3,MCU 3V3,PCA VCC / U1 VCCA（1 脚）/ U2 VCC（5 脚）/ U1 DIR（2 脚）,3.3 V,红白,2.54 mm 信号线,U1 DIR 固定接 VCCA，高电平选 A→B；各端点分别接线；去耦见 W060–W062,board_esp32s3;board_pca9685,board_esp32s3;board_pca9685
+W050,MCU_3V3,MCU 3V3,10 kΩ → PCA /OE,3.3 V,红白,电阻焊接,失去 MCU 驱动时须测得高；PCA 板载下拉不得使净电平低,board_esp32s3;board_pca9685,board_esp32s3;board_pca9685
+W051,GND,星形 GND,PCA GND / U1 GND（11–13 脚）/ U2 GND（2 脚）/ 两只 SONAR GND / LED GND / LED 电解负极,0 V,黑,各支路分别回地,芯片去耦电容就近回各自 GND,board_pca9685;led_strip;sensor_ultrasonic_l;sensor_ultrasonic_r;capacitor,
+W052,GND,逻辑 GND,U1 /OE（22 脚）及 A4–A8（6–10 脚）,0 V,黑,转接板焊点,U1 /OE 固定低；A4–A8 固定接地，因 DIR 固定 A→B；与 PCA /OE 分开,,
+W053,TRIG_L_5V,U1 B1（21 脚）,SONAR L TRIG,5 V,白,四针线束,接收端加 10 kΩ 对地；轮流触发,sensor_ultrasonic_l,
+W054,ECHO_L_5V,SONAR L ECHO,U2 1A（1 脚）,≤5.5 V,绿,四针线束,缓冲输入限值；U2 输入加 10 kΩ 对地；先用示波器验脉冲,sensor_ultrasonic_l,
+W055,TRIG_R_5V,U1 B2（20 脚）,SONAR R TRIG,5 V,白,四针线束,接收端加 10 kΩ 对地；轮流触发,sensor_ultrasonic_r,
+W056,ECHO_R_5V,SONAR R ECHO,U2 2A（3 脚）,≤5.5 V,绿,四针线束,缓冲输入限值；U2 输入加 10 kΩ 对地；先用示波器验脉冲,sensor_ultrasonic_r,
+W057,LED_DIN_5V,U1 B3（19 脚）,330 Ω 串联 → LED DIN,5 V,白,三针防反插,330 Ω 靠近 DIN；DIN 加 10 kΩ 对地；DOUT 预留绝缘,led_strip,
+W058,GND,U1 A1 / A2 / A3（3 / 4 / 5 脚）,逻辑 GND,0 V,黑,10 kΩ ×3,每通道独立下拉，定义主控复位状态,,
+W059,GND,U1 B4–B8（18–14 脚）,逻辑 GND,0 V,黑,10 kΩ ×5,每通道独立下拉；给掉电高阻态定电平，避免把输出硬短接地,,
+W060,MCU_3V3,U1 VCCA（1 脚）,U1 GND（11–13 脚）,3.3 V,—,100 nF 陶瓷,靠近 VCCA 与地焊盘，回路短,,
+W061,AUX_5V,U1 VCCB（23、24 脚）,U1 GND（11–13 脚）,5.0 V,—,100 nF + 1 µF 陶瓷并联,100 nF 紧贴电源焊盘，两个 VCCB 脚均须接通,,
+W062,MCU_3V3,U2 VCC（5 脚）,U2 GND（2 脚）,3.3 V,—,100 nF 陶瓷,与 U2 电源脚就近放置,,

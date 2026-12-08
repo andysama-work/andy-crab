@@ -1,0 +1,80 @@
+{
+  "revision": "R0.1",
+  "status": "设计基线 · 实物验证待完成",
+  "steps": [
+    {
+      "id": "identify",
+      "title": "清点与标记",
+      "parts": [
+        "battery"
+      ],
+      "instruction": "断电核对 BOM、板卡修订和接插件，标记十个舵机、双探头及线束。按接线矩阵布置配电、断电开关和测试点。",
+      "check": "确认极性、接地连续性及端子拉脱情况，完成 T01。"
+    },
+    {
+      "id": "controllers",
+      "title": "安装主控与驱动板",
+      "parts": [
+        "board_esp32s3",
+        "board_pca9685",
+        "screen_mount"
+      ],
+      "instruction": "在绝缘支架上安装板卡，留出 USB-C 插拔空间。保持 F2 断开，先验 OE 默认高与 I²C，再按清单检查外围电平。",
+      "check": "完成 T02–T03，保存复位、OE 与逐路 PWM 波形。"
+    },
+    {
+      "id": "servo-cal",
+      "title": "逐只校准舵机",
+      "parts": [
+        "leg_l1",
+        "leg_l2",
+        "leg_r1",
+        "leg_r2",
+        "claw_left",
+        "claw_right"
+      ],
+      "instruction": "托稳机构并卸下舵盘或连杆。每次只接一只舵机，在限流条件下从中位附近逐步校准。",
+      "check": "记录每路中位、允许端点、方向及峰值电流。电流突升、持续嗡鸣或卡滞时断电。"
+    },
+    {
+      "id": "linkage",
+      "title": "安装舵盘与连杆",
+      "parts": [
+        "leg_l1",
+        "leg_l2",
+        "leg_r1",
+        "leg_r2",
+        "claw_left",
+        "claw_right"
+      ],
+      "instruction": "在中位对齐机构，再按组连接，先架空验证方向与干涉，再进行低速落地试验。",
+      "check": "复核装连杆后的限位并完成 T04，进入联动前保留十路校准记录。"
+    },
+    {
+      "id": "harness",
+      "title": "安装探头、灯带并走线",
+      "parts": [
+        "sonar_housing",
+        "sensor_ultrasonic_l",
+        "sensor_ultrasonic_r",
+        "led_strip",
+        "capacitor",
+        "battery"
+      ],
+      "instruction": "安装探头、灯带与滤波电容。分开舵机回路和信号线，固定线束应力点，检查可动机构的布线余量。",
+      "check": "完成对应的供电、测距、灯带及线束检查，复核 T05–T07 和 T11。"
+    },
+    {
+      "id": "close",
+      "title": "检查干涉并合壳",
+      "parts": [
+        "shell_top",
+        "chassis_base",
+        "screen_mount",
+        "sonar_housing"
+      ],
+      "instruction": "断电检查全行程内的线束干涉，确认壳体定位、紧固件、屏幕开口及探头前方净空后固定外壳。",
+      "check": "完成合壳后的整机验收，按工程清单记录 T01–T13。"
+    }
+  ]
+}

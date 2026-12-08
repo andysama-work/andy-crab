@@ -1,0 +1,15 @@
+{
+  "reference_image": "codex-clipboard-aa89d568-29bc-49d3-9553-c612408372d2.png",
+  "capture": "single_three_quarter_photo_with_two_similar_crabs",
+  "modeled_subjects": 1,
+  "visual_targets": [
+    "Rounded scarlet shell with a continuous top surface",
+    "Black face window with two narrow cyan eyes",
+    "Thin charcoal lower body seam",
+    "Mirrored broad red pincers with silver tips and dark grips",
+    "Curved red legs with pale joint links"
+  ],
+  "engineering_part_count": 20,
+  "review_views": ["assembled", "front", "side", "top"],
+  "dimension_basis": "Existing viewer part IDs and relative scale. Hidden contours are inferred from the single photo. Fit and print dimensions require physical validation."
+}

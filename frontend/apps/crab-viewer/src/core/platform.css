@@ -1,0 +1,239 @@
+:root {
+  background: #f3eee6;
+  color: #342e28;
+  font-family: 'Instrument Sans', 'Segoe UI', 'Microsoft YaHei', sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.tw {
+  max-width: 1530px;
+  margin: auto;
+  padding: 0 clamp(12px, 3vw, 56px) 32px;
+  color: #352e28;
+}
+.tw a {
+  color: #873b29;
+  text-decoration: none;
+}
+.tw button,
+.tw select,
+.tw input {
+  font: inherit;
+}
+.tw button,
+.tw select,
+.tw input[type='search'] {
+  padding: 7px 10px;
+  background: #fffdf9;
+  border: 1px solid #cdbfb0;
+  border-radius: 4px;
+  color: inherit;
+}
+.tw button,
+.tw select {
+  cursor: pointer;
+}
+.tw button:disabled {
+  opacity: 0.5;
+}
+.tw button:focus-visible,
+.tw a:focus-visible,
+.tw input:focus-visible {
+  outline: 3px solid #a94626;
+  outline-offset: 2px;
+}
+.tw header,
+.tw-title,
+.tw nav,
+.tw-tools,
+.tw footer,
+.tw-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.tw header,
+.tw-tools,
+.tw-title {
+  justify-content: space-between;
+}
+.tw header {
+  padding: 14px 0;
+  border-bottom: 1px solid #bcae9f;
+}
+.tw header strong {
+  font-size: 17px;
+}
+.tw-title {
+  margin: 24px 0 18px;
+}
+.tw code,
+.tw output {
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+}
+.tw-title code,
+.tw-row code {
+  color: #826754;
+  font-size: 12px;
+}
+.tw h1 {
+  margin: 3px 0;
+  font-size: clamp(32px, 4vw, 56px);
+  letter-spacing: -0.05em;
+}
+.tw-title p {
+  margin: 4px 0;
+  color: #6b5b4e;
+}
+.tw nav {
+  gap: 4px;
+  border-bottom: 1px solid #c4b6a7;
+  margin-bottom: 14px;
+}
+.tw nav a {
+  padding: 9px 14px;
+  color: #685b50;
+}
+.tw nav [aria-current='page'] {
+  border-bottom: 3px solid #a13822;
+  color: #842e1f;
+  font-weight: 700;
+}
+.tw-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.3fr) minmax(280px, 1fr);
+  gap: 14px;
+}
+.tw-stage,
+.tw aside {
+  border: 1px solid #cec1b3;
+  background: #fffdf8;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.tw-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.tw-stage > p:not(.tw-orbit-hint) {
+  position: absolute;
+  top: 50%;
+  align-self: center;
+}
+.tw-orbit-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  margin: 0;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  color: #f3ece3;
+  background: #282320d9;
+  border: 1px solid #7d7066;
+  pointer-events: none;
+}
+.tw-tools {
+  padding: 9px 14px;
+  border-bottom: 1px solid #d9cec1;
+}
+.tw-tools button {
+  margin-left: 3px;
+}
+.tw-canvas {
+  min-height: 340px;
+  flex: 1;
+  background-color: #f1eadf;
+  background-image:
+    linear-gradient(#b8ab961f 1px, transparent 1px), linear-gradient(90deg, #b8ab961f 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.tw-canvas canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+.tw aside {
+  height: clamp(430px, 66vh, 780px);
+  overflow: auto;
+  padding: 18px;
+}
+.tw aside > label,
+.tw aside > label input,
+.tw aside > label select {
+  display: block;
+  width: 100%;
+  margin-bottom: 9px;
+}
+.tw aside input[type='range'] {
+  accent-color: #a64228;
+}
+.tw h3 {
+  margin: 16px 0 6px;
+}
+.tw article {
+  background: #f4eee5;
+  padding: 12px;
+  border-left: 3px solid #ae5032;
+  margin: 12px 0;
+}
+.tw .tw-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  text-align: left;
+  margin: 3px 0;
+}
+.tw [aria-pressed='true'],
+.tw button.tw-action {
+  background: #88412f;
+  color: white;
+}
+.tw [aria-pressed='true'] code {
+  color: white;
+}
+.tw footer {
+  margin-top: 18px;
+}
+.tw-filters {
+  gap: 5px;
+}
+.tw-filters button {
+  font-size: 12px;
+}
+.tw p {
+  line-height: 1.55;
+}
+.tw footer a {
+  padding: 4px;
+}
+@media (max-width: 760px) {
+  .tw-grid {
+    grid-template-columns: 1fr;
+  }
+  .tw aside {
+    height: auto;
+  }
+  .tw-canvas {
+    height: 46vh;
+    flex: auto;
+    min-height: 240px;
+  }
+  .tw nav a {
+    padding: 7px;
+  }
+  .tw-title {
+    margin: 14px 0;
+  }
+  .tw-tools button {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "unit": "V",
+  "rails": {
+    "usb_vbus": { "minimum": 4.75, "maximum": 5.25 },
+    "aux_5v": { "minimum": 4.75, "maximum": 5.25 },
+    "servo_supply_unloaded": { "minimum": 4.75, "maximum": 4.85 }
+  }
+}

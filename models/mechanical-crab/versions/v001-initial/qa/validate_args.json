@@ -1,0 +1,30 @@
+{
+    "result_path":  "f:/project/code/andy-crab/validation_result.json",
+    "objects":  [
+                    "shell_top",
+                    "screen_mount",
+                    "sonar_housing",
+                    "claw_left",
+                    "claw_right",
+                    "leg_r1",
+                    "leg_r2",
+                    "leg_r3",
+                    "leg_r4",
+                    "leg_l1",
+                    "leg_l2",
+                    "leg_l3",
+                    "leg_l4",
+                    "board_esp32s3",
+                    "board_pca9685",
+                    "sensor_ultrasonic_l",
+                    "sensor_ultrasonic_r",
+                    "led_strip",
+                    "capacitor",
+                    "battery"
+                ],
+    "allow_overlap":  true,
+    "tri_budget":  5000,
+    "run_id":  "crab-20261202-final",
+    "max_size_m":  10,
+    "prefix":  ""
+}
